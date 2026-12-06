@@ -15,6 +15,8 @@ I am currently a postdoctoral researcher at the Doñana Biological Station (EBD-
 
 I previously earned a Master's degree in Environmental Biology and Ecosystems Management (2018–2020) and a Bachelor's degree in Biological Sciences (2015–2018), both completed cum laude at the University of L'Aquila. My theses focused on species distribution modeling and biogeography, with case studies on *Canis aureus*, *Lynx lynx*, *Castor fiber*, and *Salamandrina*.
 
+Listen to my talk on [**Spotify**](https://open.spotify.com/episode/2L174EOBwpOtmpNRwD1lhg?autoplay=true), where I discuss ecological connectivity and how it can influence the expansion of certain species.
+
 ## Current Projects
 
 Currently, I am involved in [**GuardIAS**](https://guardias.eu/), a three-year Horizon Europe project, which brings together a wide range of stakeholders and experts in Invasive Alien Species (IAS) management.
