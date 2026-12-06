@@ -1,19 +1,16 @@
-\---
-
-title: "Quando un lupo diventa problematico, e perché le uccisioni non prevengono i conflitti / When a wolf becomes a problem, and why culling does not prevent conflict "
+---
+title: "Quando un lupo diventa problematico, e perché le uccisioni non prevengono i conflitti / When a wolf becomes a problem, and why culling does not prevent conflict"
 date: 2026-12-06
 permalink: /posts/2026/12/killing-wolves-italy/
 tags:
-
-* wolves
-* conflicts
-* large carnivores
-* livestock depredation
-* conservation
+  - wolves
+  - conflicts
+  - large carnivores
+  - livestock depredation
+  - conservation
 header:
-teaser: "images/wolf\_apennines\_fig1.jpg "
-
-\---
+  teaser: "images/wolf\_apennines\_fig1.jpg "
+---
 
 La domanda da cui partiamo è semplice: uccidere animali selvatici percepiti come una minaccia risolve i conflitti e i danni che possono causare? La risposta, in breve, è no!
 
@@ -21,7 +18,7 @@ Il lupo (*Canis lupus*) si sta espandendo in tutta Europa: un fenomeno che non r
 
 Da qui nasce la domanda posta all’inizio: uccidere un lupo può prevenire il rischio di conflitti? Come anticipato, la risposta è no; anzi, si può ottenere l’effetto opposto, ovvero un aumento dei danni. Nel caso del lupo, il conflitto principale è legato alla predazione del bestiame. Si stima che ogni anno i lupi uccidano circa 50.000 pecore e capre in Europa. Diversi studi hanno esaminato se l’abbattimento dei lupi fosse una misura efficace per prevenire la predazione del bestiame. I risultati hanno mostrato che l’abbattimento non produceva effetti nella prevenzione degli attacchi agli animali domestici. In alcuni casi, si è persino osservato l’effetto opposto, cioè un aumento dei livelli di predazione a danno del bestiame.
 
-!\[Figura 1. Esemplare di lupo appenninico.](/images/wolf\_apennines\_fig1.jpg)
+!\[Figura 1. Esemplare di lupo appenninico.](/images/wolf_apennines_fig1.jpg)
 *Figura 1. Esemplare di lupo appenninico.*
 
 Ma perché uccidere alcuni lupi per ridurre gli attacchi al bestiame può produrre l’effetto opposto? Le spiegazioni sono diverse. Innanzitutto, uccidere uno o pochi individui di un branco, in particolare il maschio o la femmina dominanti, può frammentare il branco, lasciando individui isolati e favorendo la formazione di nuove coppie. Questo può aumentare la predazione del bestiame perché le nuove coppie, o i singoli individui, potrebbero non essere in grado di cacciare grandi ungulati e potrebbero quindi rivolgere la propria attenzione verso prede più facili, come il bestiame o altri animali domestici. Per evitare questo effetto, sarebbe necessario abbattere una percentuale maggiore di lupi, pari a circa il 25%. Tuttavia, una percentuale di questo tipo causerebbe in breve tempo la scomparsa locale del lupo. Per alcuni questa potrebbe essere una buona notizia, ma si tratterebbe ovviamente di un danno ecologico enorme, la cui portata richiede una visione più ampia e una comprensione che non tutti possiedono.
@@ -30,7 +27,7 @@ Inoltre, l’eliminazione di un branco di lupi non garantisce la protezione del 
 
 Quindi, cosa si può fare per ridurre questi conflitti? Esistono diverse opzioni che permettono di ridurre al minimo il rischio di predazione da parte dei lupi. Innanzitutto, il bestiame non dovrebbe essere lasciato incustodito all’aperto, ma adeguatamente protetto. Le recinzioni elettrificate sono tra le soluzioni più efficaci per proteggere il bestiame, soprattutto durante la notte. Non a caso, diversi studi mostrano che il 90% degli attacchi si verifica ai danni di bestiame non protetto. Un altro strumento particolarmente efficace è rappresentato dai cani da guardiania. Questi animali, ancora diffusi in alcuni Paesi come l’Italia, hanno il compito di sorvegliare e difendere il bestiame. I lupi, come altri predatori, sono animali opportunisti: ciò significa che valutano attentamente i benefici e i rischi prima di attaccare. La presenza dei cani può comportare rischi elevati per i lupi, ad esempio la possibilità di riportare ferite gravi. In pratica, in presenza di cani da guardiania, il gioco non vale la candela e i lupi possono indirizzare la propria attenzione verso altre prede.
 
-!\[Figura 2. Cani da guardania, tra le misure più efficaci per prevenire gli attacchi al bestiame da parte dei lupi.](/images/protection\_dogs\_wolves\_fig2.jpg)
+!\[Figura 2. Cani da guardania, tra le misure più efficaci per prevenire gli attacchi al bestiame da parte dei lupi.](/images/protection_dogs_wolves_fig2.jpg)
 *Figura 2. Cani da guardania, tra le misure più efficaci per prevenire gli attacchi al bestiame da parte dei lupi.*
 
 Fortunatamente, i casi di lupi confidenti o problematici che possono attaccare l’uomo sono molto più rari. Il ritorno del lupo non comporta soltanto un maggiore rischio di attacchi al bestiame, ma aumenta anche la probabilità di incontri tra esseri umani e lupi. Anche in questo caso, è bene partire da una domanda diretta: il lupo rappresenta un rischio concreto per l’uomo? La risposta è netta: no. In caso di incontro, nella grande maggioranza dei casi un lupo, o un gruppo di lupi, tenderà a fuggire alla presenza di una persona. L’uomo rappresenta infatti una delle principali minacce per il lupo, un fenomeno con radici profonde, che risalgono all’evoluzione stessa di *Homo sapiens*.
@@ -55,7 +52,7 @@ The wolf (*Canis lupus*) is expanding across Europe. This phenomenon does not co
 
 This brings us back to the question posed at the beginning: can killing a wolf prevent conflict? As anticipated, the answer is no. In fact, it can have the opposite effect and lead to greater damage. In the case of wolves, the main source of conflict is livestock depredation. Wolves are estimated to kill around 50,000 sheep and goats in Europe every year. Several studies have examined whether wolf culling is an effective measure for preventing livestock depredation. Their findings showed that culling did not prevent attacks on domestic animals. In some cases, the opposite effect was even observed, with livestock depredation increasing.
 
-!\[Figure 1. An Apennine wolf.](/images/wolf\_apennines\_fig1.jpg)
+!\[Figure 1. An Apennine wolf.](/images/wolf_apennines_fig1.jpg)
 *Figure 1. An Apennine wolf.*
 
 But why can killing wolves to reduce attacks on livestock have the opposite effect? There are several possible explanations. First, killing one or a few members of a pack, particularly a dominant male or female, can disrupt the pack, leave individuals isolated and promote the formation of new pairs. This may increase livestock depredation because newly formed pairs, or lone individuals, may be less able to hunt large ungulates and may therefore turn their attention to easier prey, such as livestock or other domestic animals. To avoid this effect, a larger proportion of the wolf population—around 25%—would need to be culled. However, culling at this level would lead to the local disappearance of wolves in a short time. While some may regard this as good news, it would clearly represent an enormous ecological loss, the scale of which requires a broader perspective and a level of understanding that not everyone has.
@@ -64,7 +61,7 @@ Furthermore, removing a wolf pack does not guarantee long-term protection for li
 
 So, what can be done to reduce these conflicts? Several measures can help minimise the risk of wolf depredation. First, livestock should not be left unattended in open areas, but should be adequately protected. Electric fencing is among the most effective options for protecting livestock, particularly at night. Indeed, several studies show that 90% of attacks involve unprotected livestock. Livestock guardian dogs are another particularly effective tool. These dogs, which are still widely used in some countries such as Italy, are tasked with watching over and defending livestock. Wolves, like other predators, are opportunistic animals: they carefully weigh up the benefits and risks before attacking. The presence of dogs can pose considerable risks to wolves, including the possibility of serious injury. In other words, when livestock guardian dogs are present, the risk may outweigh the potential reward, and wolves may turn their attention to other prey.
 
-!\[Figure 2. Livestock guarding dogs, one of the most effective measures for preventing wolf attacks on livestock.](/images/protection\_dogs\_wolves\_fig2.jpg)
+!\[Figure 2. Livestock guarding dogs, one of the most effective measures for preventing wolf attacks on livestock.](/images/protection_dogs_wolves_fig2.jpg)
 *Figure 2. Livestock guarding dogs, one of the most effective measures for preventing wolf attacks on livestock.*
 
 Fortunately, cases involving habituated or problem wolves that may attack people are much rarer. The return of wolves does not only increase the risk of attacks on livestock; it also makes encounters between people and wolves more likely. Here, too, it is worth starting with a direct question: do wolves pose a real threat to people? The short answer is no. When an encounter occurs, in the vast majority of cases a wolf, or a group of wolves, will tend to flee when a person is present. Humans are, in fact, one of the main threats to wolves—a phenomenon with deep roots that go back to the evolution of Homo sapiens itself.
