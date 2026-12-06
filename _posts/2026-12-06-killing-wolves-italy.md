@@ -9,7 +9,7 @@ tags:
   - livestock depredation
   - conservation
 header:
-teaser: "images/wolf_apennines_fig1.jpg "
+ teaser: "images/wolf_apennines_fig1.jpg "
 ---
 La domanda da cui partiamo è semplice: uccidere animali selvatici percepiti come una minaccia risolve i conflitti e i danni che possono causare? La risposta, in breve, è no!
 
