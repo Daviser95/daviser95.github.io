@@ -11,6 +11,7 @@ tags:
 header:
  teaser: "images/wolf_apennines_fig1.jpg "
 ---
+
 La domanda da cui partiamo è semplice: uccidere animali selvatici percepiti come una minaccia risolve i conflitti e i danni che possono causare? La risposta, in breve, è no!
 
 Il lupo (*Canis lupus*) si sta espandendo in tutta Europa: un fenomeno che non riguarda soltanto questa specie, ma, più in generale, i grandi carnivori europei. Le cause sono diverse: dalla protezione legale al ritorno delle prede naturali, fino all’abbandono delle zone rurali. Oggi in Europa si stimano circa 23.000 lupi, rispetto ai circa 12.000 del 2012; negli anni Settanta, invece, ne sopravvivevano soltanto alcune centinaia, distribuite in aree disgiunte. Tuttavia, il ritorno dei grandi carnivori fa sì che comunità non più abituate, né preparate, a condividere il paesaggio con queste specie si trovino nuovamente a doverlo fare. Questo comporta un elevato rischio di conflitti tra esseri umani e fauna selvatica, che possono sfociare in atti di violenza, come dimostrano le recenti notizie di bracconaggio e avvelenamento.
